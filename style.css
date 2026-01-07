@@ -1,0 +1,145 @@
+/* counter wala  */
+
+
+body { font-family: sans-serif; text-align: center; background: #f4f4f4; padding-top: 50px; }
+#value { font-size: 5rem; font-weight: bold; display: block; margin: 20px; }
+.btn { padding: 10px 20px; font-size: 1rem; cursor: pointer; margin: 5px; border: none; background: #007bff; color: white; border-radius: 5px; }
+.btn:hover { background: #0056b3; }
+
+
+/* for login password */
+
+
+.divspace{
+ padding: 150px;
+
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 300px;
+    text-align: center;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    padding-right: 40px; /* Icon ke liye space */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.toggle-icon {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    user-select: none;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-btn:hover {
+    background-color: #0056b3;
+}
+
+
+/* Even and odd Number  */
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 350px;
+}
+
+h2 { color: #333; margin-bottom: 10px; }
+p { color: #666; font-size: 14px; }
+
+input {
+    width: 80%;
+    padding: 12px;
+    margin: 20px 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 18px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus { border-color: #764ba2; }
+
+button {
+    background: #764ba2;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover { background: #5a368a; }
+
+.result-box {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 8px;
+    background: #f9f9f9;
+    display: none; /* Shuru mein chhupa hua rahega */
+}
+
+.result-box p {
+    margin: 5px 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: #222;
+}
